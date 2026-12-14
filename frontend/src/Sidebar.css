@@ -1,0 +1,9 @@
+.sidebar { width: 260px; background: #171717; padding: 18px 12px; display: flex; flex-direction: column; }
+.new-chat { padding: 12px; border: 1px solid #444; border-radius: 8px; color: #eee; background: transparent; text-align: left; cursor: pointer; }
+.history { list-style: none; padding: 0; margin: 20px 0; overflow: auto; }
+.history li { display: flex; align-items: center; gap: 6px; padding: 8px; border-radius: 7px; }
+.history li.highlighted, .history li:hover { background: #303030; }
+.thread-title { flex: 1; text-align: left; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; border: 0; color: #eee; background: transparent; cursor: pointer; }
+.delete { border: 0; background: transparent; color: #aaa; cursor: pointer; }
+.sign { margin-top: auto; color: #999; padding: 10px; }
+@media(max-width:650px) { .sidebar { width: 150px; } }

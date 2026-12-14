@@ -1,0 +1,22 @@
+# React Environment Variables
+frontend/.env
+frontend/.env.*
+
+# Spring Boot Sensitive Configuration
+Backend/src/main/resources/application.properties
+
+# Dependencies
+frontend/node_modules/
+
+# Build files
+frontend/dist/
+frontend/build/
+Backend/target/
+
+# IDE
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
